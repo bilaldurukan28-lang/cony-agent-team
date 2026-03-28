@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+workspaces/
+aria_memory.json
+scheduled_tasks.json
+.env
+*.zip
